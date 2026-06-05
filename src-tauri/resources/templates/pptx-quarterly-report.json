@@ -1,0 +1,23 @@
+﻿{
+  "id": "pptx-quarterly-report",
+  "slides": [
+    { "title": "封面", "layout": "title", "hints": "公司名 + 季度标题 + 日期" },
+    { "title": "关键指标", "layout": "metrics", "hints": "4-6 个 KPI 卡片：营收、利润、用户量、增长率等" },
+    { "title": "业绩分析", "layout": "chart+text", "hints": "柱状图/折线图 + 同比/环比分析" },
+    { "title": "趋势图", "layout": "full-chart", "hints": "3-6 个月趋势折线图" },
+    { "title": "下季度计划", "layout": "bullet-points", "hints": "3-5 个重点目标，每项带时间线" },
+    { "title": "总结", "layout": "summary", "hints": "核心结论 + CTA（下一步行动）" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成所有幻灯片。以下是建议的 batch commands JSON 骨架，根据用户提供的具体内容填充 text 和 props：",
+    "commands_hint": [
+      { "command": "add", "path": "/slides[1]", "type": "title", "text": "{公司名} {季度}季度报告", "props": { "subtitle": "{日期}" } },
+      { "command": "add", "path": "/slides[2]", "type": "content", "text": "关键指标", "props": {} },
+      { "command": "add", "path": "/slides[3]", "type": "content", "text": "业绩分析", "props": {} },
+      { "command": "add", "path": "/slides[4]", "type": "content", "text": "趋势图", "props": {} },
+      { "command": "add", "path": "/slides[5]", "type": "content", "text": "下季度计划", "props": {} },
+      { "command": "add", "path": "/slides[6]", "type": "content", "text": "总结", "props": {} }
+    ]
+  },
+  "design_notes": "使用深色商务风格（推荐 dark--premium-navy）；每页至少一个非文字元素（图表/图标/卡片）；标题 ≥36pt，正文 ≥18pt。"
+}

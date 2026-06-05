@@ -1,0 +1,14 @@
+﻿[package]
+name = "vibe-ipc"
+version = "0.1.0"
+edition = "2021"
+description = "VibeOffice IPC transport layer - Unix socket + JSON-RPC"
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+vibe-protocol.workspace = true

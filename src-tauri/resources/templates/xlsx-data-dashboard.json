@@ -1,0 +1,37 @@
+﻿{
+  "id": "xlsx-data-dashboard",
+  "sheets": [
+    {
+      "name": "KPI 看板",
+      "columns": ["指标名称", "当前值", "目标值", "达成率", "趋势"],
+      "hints": "关键指标汇总，达成率使用条件格式（绿>80%，黄60-80%，红<60%）"
+    },
+    {
+      "name": "月度数据",
+      "columns": ["月份", "指标1", "指标2", "指标3", "指标4"],
+      "hints": "按月记录原始数据，用于图表生成"
+    },
+    {
+      "name": "图表数据源",
+      "columns": ["类别", "数值"],
+      "hints": "图表引用数据（column/line/pie 等）"
+    }
+  ],
+  "charts": [
+    { "type": "line", "data_range": "月度数据!A:E", "title": "月度趋势" },
+    { "type": "column", "data_range": "图表数据源!A:B", "title": "分类对比" },
+    { "type": "pie", "data_range": "图表数据源!A:B", "title": "占比分布" }
+  ],
+  "formulas": {
+    "达成率": "=IF(目标值>0, 当前值/目标值, 0)",
+    "环比": "=(本月-上月)/上月"
+  },
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 创建工作表、表头和图表：",
+    "commands_hint": [
+      { "command": "add", "path": "/sheets[1]", "type": "header-row", "text": "指标名称,当前值,目标值,达成率,趋势" },
+      { "command": "add", "path": "/sheets[2]", "type": "header-row", "text": "月份,指标1,指标2,指标3,指标4" },
+      { "command": "add", "path": "/sheets[3]", "type": "header-row", "text": "类别,数值" }
+    ]
+  }
+}

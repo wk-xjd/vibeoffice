@@ -1,0 +1,33 @@
+﻿{
+  "id": "xlsx-budget",
+  "sheets": [
+    {
+      "name": "预算总览",
+      "columns": ["类别", "预算金额", "实际支出", "差异", "差异率"],
+      "hints": "汇总各类别的预算 vs 实际，底部合计行使用 SUM 公式"
+    },
+    {
+      "name": "收入明细",
+      "columns": ["月份", "收入类型", "金额", "备注"],
+      "hints": "按月记录各类收入"
+    },
+    {
+      "name": "支出明细",
+      "columns": ["日期", "类别", "项目", "金额", "备注"],
+      "hints": "逐笔记录支出，类别关联预算总览"
+    }
+  ],
+  "formulas": {
+    "差异": "=预算金额-实际支出",
+    "差异率": "=IF(预算金额>0, 差异/预算金额, 0)",
+    "合计": "=SUM(range)"
+  },
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 创建工作表和表头，然后用公式填充计算列：",
+    "commands_hint": [
+      { "command": "add", "path": "/sheets[1]", "type": "header-row", "text": "类别,预算金额,实际支出,差异,差异率" },
+      { "command": "add", "path": "/sheets[2]", "type": "header-row", "text": "月份,收入类型,金额,备注" },
+      { "command": "add", "path": "/sheets[3]", "type": "header-row", "text": "日期,类别,项目,金额,备注" }
+    ]
+  }
+}

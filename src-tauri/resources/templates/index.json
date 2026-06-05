@@ -1,0 +1,113 @@
+﻿{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "id": "pptx-quarterly-report",
+      "name": "季度报告",
+      "name_en": "Quarterly Report",
+      "doc_type": "pptx",
+      "category": "business",
+      "keywords": ["季度", "季报", "quarter", "quarterly", "Q1", "Q2", "Q3", "Q4", "业绩"],
+      "description": "季度业绩回顾与下季度计划",
+      "recommended_styles": ["dark--premium-navy", "light--minimal-corporate"],
+      "estimated_slides": 6,
+      "file": "pptx-quarterly-report.json"
+    },
+    {
+      "id": "pptx-product-intro",
+      "name": "产品介绍",
+      "name_en": "Product Introduction",
+      "doc_type": "pptx",
+      "category": "marketing",
+      "keywords": ["产品", "介绍", "product", "launch", "发布", "功能"],
+      "description": "产品功能介绍与客户案例",
+      "recommended_styles": ["dark--cyber-future", "light--isometric-clean"],
+      "estimated_slides": 6,
+      "file": "pptx-product-intro.json"
+    },
+    {
+      "id": "pptx-training",
+      "name": "培训课件",
+      "name_en": "Training Course",
+      "doc_type": "pptx",
+      "category": "education",
+      "keywords": ["培训", "课件", "training", "course", "教学", "学习"],
+      "description": "知识点讲解与练习",
+      "recommended_styles": ["light--training-interactive", "warm--playful-organic"],
+      "estimated_slides": 8,
+      "file": "pptx-training.json"
+    },
+    {
+      "id": "pptx-pitch-deck",
+      "name": "融资路演",
+      "name_en": "Pitch Deck",
+      "doc_type": "pptx",
+      "category": "investment",
+      "keywords": ["融资", "路演", "pitch", "投资", "BP", "商业计划"],
+      "description": "投资人路演演示文稿",
+      "recommended_styles": ["dark--investor-pitch", "dark--premium-navy"],
+      "estimated_slides": 8,
+      "file": "pptx-pitch-deck.json"
+    },
+    {
+      "id": "docx-meeting-notes",
+      "name": "会议纪要",
+      "name_en": "Meeting Notes",
+      "doc_type": "docx",
+      "category": "business",
+      "keywords": ["会议", "纪要", "meeting", "notes", "记录"],
+      "description": "会议要点、决议与待办事项",
+      "file": "docx-meeting-notes.json"
+    },
+    {
+      "id": "docx-project-report",
+      "name": "项目报告",
+      "name_en": "Project Report",
+      "doc_type": "docx",
+      "category": "business",
+      "keywords": ["项目", "报告", "project", "report", "进展", "进度"],
+      "description": "项目进展、风险与下一步计划",
+      "file": "docx-project-report.json"
+    },
+    {
+      "id": "docx-proposal",
+      "name": "商业提案",
+      "name_en": "Business Proposal",
+      "doc_type": "docx",
+      "category": "business",
+      "keywords": ["提案", "方案", "proposal", "商业", "计划书"],
+      "description": "问题分析、方案概述与实施计划",
+      "file": "docx-proposal.json"
+    },
+    {
+      "id": "docx-weekly-report",
+      "name": "周报",
+      "name_en": "Weekly Report",
+      "doc_type": "docx",
+      "category": "business",
+      "keywords": ["周报", "weekly", "本周", "下周"],
+      "description": "本周完成、下周计划与风险",
+      "file": "docx-weekly-report.json"
+    },
+    {
+      "id": "xlsx-budget",
+      "name": "预算表",
+      "name_en": "Budget Sheet",
+      "doc_type": "xlsx",
+      "category": "finance",
+      "keywords": ["预算", "budget", "费用", "支出", "收入"],
+      "description": "收支预算与类别汇总",
+      "file": "xlsx-budget.json"
+    },
+    {
+      "id": "xlsx-data-dashboard",
+      "name": "数据看板",
+      "name_en": "Data Dashboard",
+      "doc_type": "xlsx",
+      "category": "analytics",
+      "keywords": ["看板", "dashboard", "仪表盘", "数据分析", "KPI"],
+      "description": "KPI 指标跟踪与可视化图表",
+      "file": "xlsx-data-dashboard.json"
+    }
+  ]
+}

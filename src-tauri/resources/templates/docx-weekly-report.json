@@ -1,0 +1,19 @@
+﻿{
+  "id": "docx-weekly-report",
+  "sections": [
+    { "heading": "本周完成", "hints": "编号列表，按优先级排列" },
+    { "heading": "下周计划", "hints": "编号列表，标注负责人和预估时长" },
+    { "heading": "风险与阻塞", "hints": "列出阻塞项及需要的支持" },
+    { "heading": "数据指标", "hints": "关键 KPI 变化对比（本周 vs 上周）" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成周报结构：",
+    "commands_hint": [
+      { "command": "add", "path": "/body", "type": "heading", "text": "周报 — {日期范围}", "props": { "level": "1" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "本周完成", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "下周计划", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "风险与阻塞", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "数据指标", "props": { "level": "2" } }
+    ]
+  }
+}

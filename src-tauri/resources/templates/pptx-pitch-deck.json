@@ -1,0 +1,27 @@
+﻿{
+  "id": "pptx-pitch-deck",
+  "slides": [
+    { "title": "封面", "layout": "title", "hints": "公司名 + 一句话定位" },
+    { "title": "问题", "layout": "problem", "hints": "目标市场面临的核心痛点" },
+    { "title": "市场", "layout": "market-size", "hints": "TAM/SAM/SOM 三层市场规模" },
+    { "title": "产品", "layout": "solution", "hints": "产品截图/演示 + 核心价值" },
+    { "title": "商业模式", "layout": "business-model", "hints": "盈利方式 + 单位经济模型" },
+    { "title": "竞争优势", "layout": "comparison", "hints": "竞品对比矩阵或护城河" },
+    { "title": "团队", "layout": "team", "hints": "核心成员 + 关键背景" },
+    { "title": "融资计划", "layout": "ask", "hints": "融资金额 + 用途分配 + 里程碑" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成所有幻灯片。按投资人路演标准结构填充：",
+    "commands_hint": [
+      { "command": "add", "path": "/slides[1]", "type": "title", "text": "{公司名}", "props": { "subtitle": "{一句话定位}" } },
+      { "command": "add", "path": "/slides[2]", "type": "content", "text": "问题", "props": {} },
+      { "command": "add", "path": "/slides[3]", "type": "content", "text": "市场机会", "props": {} },
+      { "command": "add", "path": "/slides[4]", "type": "content", "text": "产品", "props": {} },
+      { "command": "add", "path": "/slides[5]", "type": "content", "text": "商业模式", "props": {} },
+      { "command": "add", "path": "/slides[6]", "type": "content", "text": "竞争优势", "props": {} },
+      { "command": "add", "path": "/slides[7]", "type": "content", "text": "团队", "props": {} },
+      { "command": "add", "path": "/slides[8]", "type": "content", "text": "融资计划", "props": {} }
+    ]
+  },
+  "design_notes": "使用 dark--investor-pitch 风格；数据驱动（每页至少一个数字/图表）；控制在 10 分钟演讲节奏。"
+}

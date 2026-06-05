@@ -1,0 +1,22 @@
+﻿{
+  "id": "docx-project-report",
+  "sections": [
+    { "heading": "封面", "hints": "项目名称 + 版本号 + 日期 + 负责人" },
+    { "heading": "摘要", "hints": "1-2 段，概述项目状态与关键结论" },
+    { "heading": "背景", "hints": "项目背景、目标与范围" },
+    { "heading": "进展", "hints": "按里程碑列出完成/进行中/待启动" },
+    { "heading": "风险与问题", "hints": "风险矩阵或列表：风险 | 影响 | 缓解措施" },
+    { "heading": "下一步计划", "hints": "未来 2-4 周工作计划，按优先级排列" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成报告结构：",
+    "commands_hint": [
+      { "command": "add", "path": "/body", "type": "heading", "text": "{项目名称} 项目报告", "props": { "level": "1" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "摘要", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "背景", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "进展", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "风险与问题", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "下一步计划", "props": { "level": "2" } }
+    ]
+  }
+}

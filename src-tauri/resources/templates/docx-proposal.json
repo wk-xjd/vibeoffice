@@ -1,0 +1,22 @@
+﻿{
+  "id": "docx-proposal",
+  "sections": [
+    { "heading": "封面", "hints": "提案名称 + 提案方公司 + 日期" },
+    { "heading": "问题分析", "hints": "客户面临的核心问题/挑战" },
+    { "heading": "方案概述", "hints": "解决方案的整体思路和关键优势" },
+    { "heading": "实施计划", "hints": "阶段划分 + 里程碑 + 时间线甘特图" },
+    { "heading": "预算", "hints": "费用明细表：项目 | 单价 | 数量 | 小计" },
+    { "heading": "团队", "hints": "项目团队成员及职责" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成提案文档结构：",
+    "commands_hint": [
+      { "command": "add", "path": "/body", "type": "heading", "text": "商业提案：{方案名称}", "props": { "level": "1" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "问题分析", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "方案概述", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "实施计划", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "预算", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "团队", "props": { "level": "2" } }
+    ]
+  }
+}

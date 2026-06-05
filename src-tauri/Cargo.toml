@@ -1,0 +1,34 @@
+[package]
+name = "vibe-gateway"
+version = "0.1.0"
+description = "VibeOffice Gateway - Tauri main process"
+authors = ["you"]
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.6.2", features = [] }
+
+[dependencies]
+serde_json.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+uuid.workspace = true
+vibe-protocol.workspace = true
+vibe-ipc.workspace = true
+
+tauri = { version = "2.11.2", features = [] }
+tauri-plugin-dialog = "2.7.1"
+lopdf = "0.34"
+pdf-extract = "0.7"
+open = "5"
+rusqlite = { version = "0.32", features = ["bundled"] }
+notify = "7"
+lru = "0.12"

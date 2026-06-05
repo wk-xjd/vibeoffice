@@ -1,0 +1,25 @@
+﻿[package]
+name = "vibe-agent"
+version = "0.1.0"
+edition = "2021"
+description = "VibeOffice Agent process - LLM interaction + tool routing"
+
+[[bin]]
+name = "vibe-agent"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+vibe-protocol.workspace = true
+vibe-ipc.workspace = true
+
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", features = ["stream", "json"] }
+futures-util = "0.3"

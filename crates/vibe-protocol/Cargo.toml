@@ -1,0 +1,11 @@
+﻿[package]
+name = "vibe-protocol"
+version = "0.1.0"
+edition = "2021"
+description = "VibeOffice shared protocol types - JSON-RPC + domain value objects"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+uuid.workspace = true

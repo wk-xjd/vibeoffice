@@ -1,0 +1,27 @@
+﻿{
+  "id": "pptx-training",
+  "slides": [
+    { "title": "封面", "layout": "title", "hints": "课程名 + 讲师 + 日期" },
+    { "title": "课程大纲", "layout": "toc", "hints": "目录列表，标注预估时长" },
+    { "title": "知识点 1", "layout": "content+image", "hints": "概念讲解 + 图示" },
+    { "title": "知识点 2", "layout": "content+image", "hints": "概念讲解 + 图示" },
+    { "title": "知识点 3", "layout": "content+image", "hints": "概念讲解 + 图示" },
+    { "title": "案例演示", "layout": "example", "hints": "实际案例 + 步骤拆解" },
+    { "title": "练习", "layout": "exercise", "hints": "3-5 道练习题或讨论问题" },
+    { "title": "总结与 Q&A", "layout": "summary", "hints": "关键要点回顾 + Q&A 时间" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成所有幻灯片。根据课程主题填充具体知识点内容：",
+    "commands_hint": [
+      { "command": "add", "path": "/slides[1]", "type": "title", "text": "{课程名}", "props": { "subtitle": "{讲师} | {日期}" } },
+      { "command": "add", "path": "/slides[2]", "type": "content", "text": "课程大纲", "props": {} },
+      { "command": "add", "path": "/slides[3]", "type": "content", "text": "知识点 1", "props": {} },
+      { "command": "add", "path": "/slides[4]", "type": "content", "text": "知识点 2", "props": {} },
+      { "command": "add", "path": "/slides[5]", "type": "content", "text": "知识点 3", "props": {} },
+      { "command": "add", "path": "/slides[6]", "type": "content", "text": "案例演示", "props": {} },
+      { "command": "add", "path": "/slides[7]", "type": "content", "text": "练习", "props": {} },
+      { "command": "add", "path": "/slides[8]", "type": "content", "text": "总结与 Q&A", "props": {} }
+    ]
+  },
+  "design_notes": "使用浅色/暖色系风格（推荐 light--training-interactive）；知识点页左右分栏（文字+图示）；练习页使用编号列表。"
+}

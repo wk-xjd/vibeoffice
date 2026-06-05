@@ -1,0 +1,23 @@
+﻿{
+  "id": "pptx-product-intro",
+  "slides": [
+    { "title": "封面", "layout": "title", "hints": "产品名 + slogan + 版本号" },
+    { "title": "痛点", "layout": "icon-grid", "hints": "3-4 个用户痛点，每个配图标" },
+    { "title": "解决方案", "layout": "comparison", "hints": "Before/After 或问题→解决" },
+    { "title": "产品特性", "layout": "feature-cards", "hints": "3-6 个核心特性卡片" },
+    { "title": "客户案例", "layout": "testimonial", "hints": "1-2 个客户故事 + 数据佐证" },
+    { "title": "CTA", "layout": "cta", "hints": "行动号召：试用/注册/联系 + 二维码/链接" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成所有幻灯片。根据用户提供的产品信息填充内容：",
+    "commands_hint": [
+      { "command": "add", "path": "/slides[1]", "type": "title", "text": "{产品名}", "props": { "subtitle": "{slogan}" } },
+      { "command": "add", "path": "/slides[2]", "type": "content", "text": "用户面临的问题", "props": {} },
+      { "command": "add", "path": "/slides[3]", "type": "content", "text": "我们的解决方案", "props": {} },
+      { "command": "add", "path": "/slides[4]", "type": "content", "text": "核心特性", "props": {} },
+      { "command": "add", "path": "/slides[5]", "type": "content", "text": "客户案例", "props": {} },
+      { "command": "add", "path": "/slides[6]", "type": "content", "text": "立即体验", "props": {} }
+    ]
+  },
+  "design_notes": "科技产品推荐 dark--cyber-future 风格；强调视觉元素（产品截图/图标）；CTA 页使用强调色按钮。"
+}

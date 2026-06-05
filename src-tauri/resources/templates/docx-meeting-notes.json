@@ -1,0 +1,21 @@
+﻿{
+  "id": "docx-meeting-notes",
+  "sections": [
+    { "heading": "会议信息", "hints": "标题、日期、地点、参会人列表" },
+    { "heading": "议题", "hints": "编号列表，每项标注负责人" },
+    { "heading": "讨论要点", "hints": "按议题分段，记录关键发言" },
+    { "heading": "决议", "hints": "编号列表，明确结论" },
+    { "heading": "待办事项", "hints": "表格：事项 | 负责人 | 截止日期 | 状态" }
+  ],
+  "batch_skeleton": {
+    "instruction": "用 officecli batch 一次性生成文档结构，根据会议内容填充各章节：",
+    "commands_hint": [
+      { "command": "add", "path": "/body", "type": "heading", "text": "会议纪要：{主题}", "props": { "level": "1" } },
+      { "command": "add", "path": "/body", "type": "paragraph", "text": "日期：{日期} | 地点：{地点}", "props": {} },
+      { "command": "add", "path": "/body", "type": "heading", "text": "参会人", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "议题", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "决议", "props": { "level": "2" } },
+      { "command": "add", "path": "/body", "type": "heading", "text": "待办事项", "props": { "level": "2" } }
+    ]
+  }
+}
